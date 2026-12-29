@@ -10,7 +10,6 @@
 ---
 
 ### 🌿 Current Growth
-- 👾 Building **GameLab.uz**, full control ecosystem for game clubs
 - 🚀 Building **AllMaster.uz**, an temporary job finding platform  
 - 🧠 Exploring **PostgreSQL**, **Next.js**, and **AI integrations**  
 - 🎯 Focusing on **clean code** and **human-centered design**
